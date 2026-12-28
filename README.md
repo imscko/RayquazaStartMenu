@@ -1,7 +1,7 @@
 # RayquazaStartMenu — Kit Ultra-Ligero Estilo Windows 11 + Tema Rayquaza
 
 ![Windows](https://img.shields.io/badge/OS-Windows%2010%20%7C%2011%20(64--bit)-0078D6?logo=windows)
-![Version](https://img.shields.io/badge/Version-1.0.0-2ea44f)
+![Version](https://img.shields.io/badge/Version-1.1.0-2ea44f)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Status](https://img.shields.io/badge/Portable-Yes-orange)
 
@@ -45,6 +45,10 @@ Suite portable y ultra-ligera para transformar la barra de tareas, el menú Inic
 ---
 
 ## 🗂️ Control de Versiones (Changelog)
+
+### `v1.1.0` (2026-12-28)
+- Actualización de `RayquazaStartMenu.cs` y recompilación de `RayquazaStartMenu.exe` (77 KB).
+- Paquete portable `BarraWin11_Rayquaza_Portable.zip` reconstruido con la última versión.
 
 ### `v1.0.0` (2026-12-28)
 - Lanzamiento inicial con `RayquazaStartMenu.exe`, `GenRayquazaCursors.exe` y `TaskbarX`.
