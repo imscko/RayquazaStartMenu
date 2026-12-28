@@ -47,8 +47,9 @@ Suite portable y ultra-ligera para transformar la barra de tareas, el menú Inic
 ## 🗂️ Control de Versiones (Changelog)
 
 ### `v1.1.0` (2026-12-28)
-- Actualización de `RayquazaStartMenu.cs` y recompilación de `RayquazaStartMenu.exe` (77 KB).
-- Paquete portable `BarraWin11_Rayquaza_Portable.zip` reconstruido con la última versión.
+- **Corrección automática de barra de tareas:** Se solucionó un fallo de Windows 10 en el que, si el Explorador de Windows (`explorer.exe`) se reiniciaba o cerraba, la barra perdía su estilo y volvía a verse negra con los iconos a la izquierda.
+- **Vigilancia inteligente (`TaskbarXWatchdog`):** `RayquazaStartMenu.exe` ahora supervisa la barra cada 3 segundos y la restaura automáticamente en caso de reinicio o cierre inesperado, sin que el usuario tenga que hacer nada.
+- **Paquete portable actualizado:** `BarraWin11_Rayquaza_Portable.zip` ya incluye esta mejora lista para usar en cualquier PC.
 
 ### `v1.0.0` (2026-12-28)
 - Lanzamiento inicial con `RayquazaStartMenu.exe`, `GenRayquazaCursors.exe` y `TaskbarX`.
