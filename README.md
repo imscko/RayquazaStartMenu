@@ -9,6 +9,14 @@ Suite portable y ultra-ligera para transformar la barra de tareas, el menú Inic
 
 ---
 
+## 🎯 ¿Qué problemas soluciona?
+
+- **Personalización sin romper Windows:** Transforma la barra de tareas y el menú Inicio de Windows 10 al estilo Windows 11 sin modificar `explorer.exe` ni perder atajos nativos (`Win+I`, `Alt+Tab`, `Win+Shift+S`).
+- **Bajo consumo de recursos:** Reemplaza alternativas pesadas manteniendo el consumo en ~15 a 45 MB de RAM.
+- **Recuperación automática ante fallos de `explorer.exe`:** Corrige el error clásico de TaskbarX en Windows 10 donde, si el Explorador se reinicia, la barra vuelve a verse negra y con iconos a la izquierda (`TaskbarXWatchdog` la restaura solo).
+
+---
+
 ## ✨ Características Principales
 
 - **`RayquazaStartMenu.exe`**: Menú de Inicio nativo personalizado con temática Rayquaza y bajo consumo de memoria.
