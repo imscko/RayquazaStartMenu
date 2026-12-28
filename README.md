@@ -62,8 +62,8 @@ Suite portable y ultra-ligera para transformar la barra de tareas, el menú Inic
 
 Si este proyecto te ayudó a personalizar tu PC o te pareció una idea innovadora, puedes apoyar su desarrollo continuo con una donación:
 
-- ☕ **Ko-fi**: `https://ko-fi.com/TU_USUARIO` *(reemplaza con tu enlace)*
-- 💳 **PayPal**: `https://paypal.me/TU_USUARIO` *(reemplaza con tu enlace)*
+- [![Donar con PayPal](https://img.shields.io/badge/PayPal-Donar%20con%20PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=EJV2WGUVFABBU)
+- 💳 **Enlace directo de PayPal**: [Apoyar con una donación](https://www.paypal.com/donate/?hosted_button_id=EJV2WGUVFABBU)
 - ⭐ **GitHub**: ¡Deja una estrella en el repositorio para ayudar a que más personas lo descubran!
 
 ---
